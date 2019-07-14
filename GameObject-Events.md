@@ -7,3 +7,4 @@ A GameObject has multiple events.
 * `clickEnd(sf::Event::MouseButtonEvent mouseEvent)` fires when a Mouse button is released.
 * `holdStart(sf::Event::MouseButtonEvent mouseEvent)` fires when a Mouse button is hold down for a short amount of time.
 * `holdEnd(sf::Event::MouseButtonEvent mouseEvent)` fires when a Mouse button is released, but only if it was held down.
+![Object events case 1](https://raw.githubusercontent.com/cblech/FactoryGame/master/wiki/pics/EventsPic1.png)
